@@ -48,7 +48,3 @@ python3 -m http.server 8000
 ```
 Then open http://localhost:8000.
 
-## A note on past employers
-
-The "Selected work" cards describe problems, your role and results only. Keep it that way:
-no internal architecture, code, screenshots or unpublished data from Uber, Apple or Aurora.

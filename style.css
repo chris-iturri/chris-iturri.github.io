@@ -206,7 +206,7 @@ h3 { font-size: 21px; line-height: 1.25; font-weight: 650; }
 /* ---------- Telemetry strip ---------- */
 .telemetry {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--surface);
@@ -396,9 +396,9 @@ form { display: grid; gap: 16px; }
 @media (max-width: 760px) {
   .hero .wrap:not(.telemetry-wrap) { grid-template-columns: 1fr; }
   .sweep { max-width: 300px; margin: 0 auto; order: -1; }
-  .telemetry { grid-template-columns: 1fr 1fr; }
-  .telemetry div:nth-child(3) { border-left: 0; }
-  .telemetry div:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .telemetry { grid-template-columns: 1fr; }
+  .telemetry div { border-left: 0; }
+  .telemetry div + div { border-top: 1px solid var(--line); }
   .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 24px; }
   .cards, .cards.two, .skills { grid-template-columns: 1fr; }
   .row-2 { grid-template-columns: 1fr; }
