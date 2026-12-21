@@ -42,14 +42,14 @@
       </div>
       <div class="sweep" aria-hidden="true">
         <canvas id="sweep"></canvas>
-        <span class="sweep-label">Scan 062,000 · edge cases flagged</span>
+        <span class="sweep-label">Scan 062,000 · decisions evaluated</span>
       </div>
     </div>
 
     <div class="wrap telemetry-wrap">
       <div class="telemetry" role="list">
         <div role="listitem"><b>3</b><span>self-driving stacks: Uber, Apple, Aurora</span></div>
-        <div role="listitem"><b>62k+</b><span>simulations searched for rare failures</span></div>
+        <div role="listitem"><b>62k+</b><span>simulations processed by a system I built</span></div>
         <div role="listitem"><b>1</b><span>patent pending on learned decision logic</span></div>
       </div>
     </div>
@@ -60,11 +60,11 @@
     <div class="wrap about-grid">
       <div class="section-head">
         <p class="eyebrow">About</p>
-        <h2>Finding where smart systems break.</h2>
+        <h2>Building systems that decide for themselves.</h2>
       </div>
       <div class="about-body">
         <p>I build the parts of AI systems that make decisions. At Aurora, that meant helping replace hand-written rules with a neural network that now runs on self-driving trucks. Before that, I helped launch Uber's first self-driving service in Pittsburgh and led a team at Apple.</p>
-        <p>Now I build retrieval and agent systems with the same mindset: measure everything, hunt down the edge cases, and ship things that hold up in the real world.</p>
+        <p>Now I'm building retrieval and agent systems: software that can read, decide and act on its own, and that people can rely on.</p>
         <p>I'm open to full-time roles, consulting projects, and conversations with founders and investors building in AI, robotics or autonomy.</p>
         <ul class="tags accent open-to" aria-label="Open to">
           <li>Full-time roles</li><li>Consulting</li><li>Founding &amp; investment</li>
@@ -88,7 +88,7 @@
           <h3>Grounded RAG with self-checking answers</h3>
           <p>A retrieval system that sorts documents by how much depth they hold, pulls only the relevant ones, and checks its own answers before replying.</p>
           <div class="metric"><b>100%</b><span>document-level hit rate on a 51-question validation set</span></div>
-          <ul class="tags"><li>Python</li><li>RAG</li><li>LangChain</li><li>Docker Compose</li><li>Caddy</li><li>Evaluation</li></ul>
+          <ul class="tags"><li>Python</li><li>RAG</li><li>LangChain</li><li>Docker Compose</li><li>Caddy</li></ul>
           <details>
             <summary>The story</summary>
             <p>Most document chatbots fail quietly: they answer confidently from the wrong page. I built a quality-evaluation layer that scores each answer and falls back to web search when the documents can't support it, which made answers more complete and cut hallucinations.</p>
@@ -105,7 +105,7 @@
           <ul class="tags"><li>Python</li><li>Agentic AI</li><li>OpenAI API</li><li>Anthropic API</li></ul>
           <details>
             <summary>The story</summary>
-            <p>Self-driving taught me that perception, planning and control have to work as one loop. Computer-use agents have the same loop on a desktop: look at the screen, decide, act, check. I prototyped navigation and control to learn where these agents get lost, and how to catch them when they do.</p>
+            <p>Self-driving taught me that perception, planning and control have to work as one loop. Computer-use agents have the same loop on a desktop: look at the screen, decide, act, check.</p>
           </details>
           <div class="card-links"><a href="#">Code →</a><a href="#">Demo video →</a></div>
         </article>
@@ -124,9 +124,21 @@
 
       <div class="cards">
         <article class="card">
+          <span class="kicker">Aurora · Patent pending</span>
+          <h3>Learned decision logic</h3>
+          <p>Created a way to tell whether the truck made the right decision. It became the training signal for a neural network that replaced hand-written rules, now in production and patent pending.</p>
+          <div class="metric"><b>In prod</b><span>on Aurora's self-driving trucks, improving on-road performance</span></div>
+          <ul class="tags"><li>PyTorch</li><li>Supervised learning</li><li>Model training</li></ul>
+          <details>
+            <summary>The story</summary>
+            <p>Hand-written rules work until the world does something nobody planned for. I designed a way to label whether the truck's decisions were correct. That work became the foundation for training a neural network to make those decisions instead, which is now in production on Aurora's trucks and patent pending (A-052168-US).</p>
+          </details>
+        </article>
+
+        <article class="card">
           <span class="kicker">Aurora · Senior SWE</span>
-          <h3>Critical failure detection</h3>
-          <p>Automatically found rare edge-case failures hidden across tens of thousands of simulated drives.</p>
+          <h3>Scenario mining system</h3>
+          <p>Built a system that mines tens of thousands of simulated drives and surfaces the rare failures that matter.</p>
           <div class="metric"><b>~900</b><span>autonomy engineers fixing issues in simulation, not on the highway</span></div>
           <ul class="tags"><li>Python</li><li>Simulation</li><li>Evaluation</li></ul>
           <details>
@@ -136,23 +148,11 @@
         </article>
 
         <article class="card">
-          <span class="kicker">Aurora · Patent pending</span>
-          <h3>Learned decision logic</h3>
-          <p>Designed the labels and validation framework that let a neural network replace hand-engineered decision rules.</p>
-          <div class="metric"><b>In prod</b><span>on Aurora's self-driving trucks, improving on-road performance</span></div>
-          <ul class="tags"><li>PyTorch</li><li>Supervised learning</li><li>Data labeling</li></ul>
-          <details>
-            <summary>The story</summary>
-            <p>Hand-written rules work until the world does something nobody planned for. I designed discrete decision labels and a validation method that made it possible to train a deep network for the job and prove it was safe to ship. Patent pending (A-052168-US).</p>
-          </details>
-        </article>
-
-        <article class="card">
           <span class="kicker">Aurora · ML</span>
-          <h3>Redundancy detection model</h3>
+          <h3>Scenario similarity model</h3>
           <p>A PyTorch model that spots scenarios testing the same thing, so compute goes where it teaches something new.</p>
           <div class="metric"><b>50%</b><span>potential reduction in simulation cost across scenarios</span></div>
-          <ul class="tags"><li>PyTorch</li><li>Statistics</li><li>70/30 evaluation</li></ul>
+          <ul class="tags"><li>PyTorch</li><li>Statistics</li><li>Model training</li></ul>
           <details>
             <summary>The story</summary>
             <p>Running every scenario is expensive. I trained a model to flag redundant ones and validated it with statistical modeling and a held-out test split before anyone relied on it.</p>
@@ -167,16 +167,16 @@
           <ul class="tags"><li>C++</li><li>Distributed systems</li><li>Leadership</li></ul>
           <details>
             <summary>The story</summary>
-            <p>Alongside the scale-up, I wrote C++ simulation validators for autonomy behavior and tuned human-driver models (IDM variants) so simulated traffic behaved more like real people.</p>
+            <p>Alongside the scale-up, I built C++ components that judged autonomy behavior in simulation, and human-driver behavior models (IDM variants) so simulated traffic acted like real people.</p>
           </details>
         </article>
 
         <article class="card">
           <span class="kicker">Apple · Special Projects</span>
-          <h3>Autonomy triage team</h3>
-          <p>Formed and trained a team of engineers to categorize and track down issues in the autonomous system.</p>
+          <h3>Diagnostics team and operator tools</h3>
+          <p>Built and trained a team that diagnosed autonomy issues, and built the C++ operator display test crews used to see system state.</p>
           <div class="metric"><b>+20%</b><span>autonomous deployment success</span></div>
-          <ul class="tags"><li>Triage</li><li>C++</li><li>Python</li></ul>
+          <ul class="tags"><li>Diagnostics</li><li>C++</li><li>Python</li></ul>
           <details>
             <summary>The story</summary>
             <p>I also built a C++ visualization for the operator control station so test teams could see system state at a glance, and automated a daily chore that saved an hour of work every day.</p>
@@ -185,8 +185,8 @@
 
         <article class="card">
           <span class="kicker">Uber ATG</span>
-          <h3>Robotic test obstacles</h3>
-          <p>Designed an automated robotic obstacle system for testing self-driving cars on the track.</p>
+          <h3>Robotic obstacle system</h3>
+          <p>Designed and programmed robots that moved into the path of self-driving cars on command, so engineers could safely rehearse dangerous situations.</p>
           <div class="metric"><b>2016</b><span>helped launch the first self-driving service in Pittsburgh</span></div>
           <ul class="tags"><li>C++</li><li>Python</li><li>Hardware</li></ul>
           <details>
@@ -233,7 +233,7 @@
         </div>
         <div class="skill-group">
           <h3>Autonomy</h3>
-          <ul class="tags"><li>Simulation</li><li>Evaluation</li><li>Failure analysis</li><li>Data labeling</li><li>Robotics</li></ul>
+          <ul class="tags"><li>Simulation</li><li>Evaluation</li><li>Decision-making</li><li>Model training</li><li>Robotics</li></ul>
         </div>
       </div>
     </div>
